@@ -291,24 +291,8 @@
         </p>
       </div>
 
-      <div id="wedding-gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        <div class="col-span-full py-12 md:py-16 px-6 sm:px-10 text-center bg-white/85 backdrop-blur-sm rounded-3xl border border-dashed border-amber-300 shadow-sm max-w-2xl mx-auto my-2">
-          <div class="w-16 h-16 sm:w-20 sm:h-20 bg-gradient-to-br from-amber-100 to-amber-50 rounded-full flex items-center justify-center mx-auto mb-4 border-2 border-amber-300 shadow-sm">
-            <span class="text-3xl sm:text-4xl animate-bounce">📸</span>
-          </div>
-          <div class="wedding-badge mb-3">✨ Álbum Comemorativo</div>
-          <h3 class="font-serif text-2xl sm:text-3xl font-bold text-stone-800 mb-3">
-            Em breve teremos as fotos aqui! 💛
-          </h3>
-          <p class="text-stone-600 font-serif italic text-base sm:text-lg mb-3">
-            Os registros e momentos mais especiais das nossas Bodas de Ouro estarão disponíveis aqui em breve.
-          </p>
-          <div class="inline-flex items-center gap-2 px-4 py-2 bg-amber-50/90 rounded-full border border-amber-200 text-amber-900 text-xs sm:text-sm font-medium">
-            <span class="inline-block w-2.5 h-2.5 rounded-full bg-amber-500 animate-pulse"></span>
-            <span>Aguardem, logo mais o álbum será atualizado com todas as lembranças deste dia tão especial!</span>
-          </div>
-        </div>
-      </div>
+      <p class="text-center mb-6 text-stone-700">Toque em uma foto para ampliar ou escolha “Baixar foto” para salvar o original.</p>
+      <div id="wedding-gallery-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-6"></div>
     </div>
   </section>
 
@@ -687,6 +671,7 @@
         <h4 id="lightbox-title" class="font-serif text-base sm:text-lg md:text-xl font-bold line-clamp-1"></h4>
         <p id="lightbox-caption" class="text-xs text-stone-300 line-clamp-1"></p>
       </div>
+      <a id="album-download" class="hidden ml-auto mr-2 rounded-full bg-amber-100 text-amber-950 px-4 py-3 text-sm font-semibold shrink-0" download>Baixar foto</a>
       <button id="lightbox-close" class="p-2 text-white/80 hover:text-white text-3xl font-light focus:outline-none shrink-0" aria-label="Fechar">&times;</button>
     </div>
 
